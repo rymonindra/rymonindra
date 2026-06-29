@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<!--
+<!-- comment -->
 **rymonindra/rymonindra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -13,4 +13,20 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+  
+## I need to highlight these ==very important words==.
+- [x] Write the press release
+- [ ] Update the website
+- [ ] Contact the media
+
+```
+{
+  "firstName": "Monindra",
+  "lastName": "Roy",
+  "age": 25
+}
+```
+| Syntax | Description |
+| ----------- | ----------- |
+| Header | Title |
+| Paragraph | Text |
